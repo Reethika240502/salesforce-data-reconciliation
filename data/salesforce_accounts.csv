@@ -1,0 +1,5 @@
+account_id,account_name,industry,annual_revenue,last_modified
+SF001,Acme Corp,Manufacturing,1250000,2025-09-15
+SF002,BlueSky LLC,Technology,750000,2025-09-12
+SF003,GreenFoods,Retail,300000,2025-09-10
+SF004,Delta Inc,Finance,0,2025-09-08

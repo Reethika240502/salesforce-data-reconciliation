@@ -1,0 +1,5 @@
+account_id,account_name,industry,annual_revenue,last_sync
+INT001,Acme Corporation,Manufacturing,1250000,2025-09-16
+INT002,BlueSky LLC,Technology,750000,2025-09-12
+INT003,GreenFoods,Retail,295000,2025-09-11
+INT004,Epsilon Co,Services,200000,2025-09-07
